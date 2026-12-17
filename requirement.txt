@@ -1,0 +1,9 @@
+numpy
+pandas
+
+# Deep Learning & NLP
+torch
+
+# Notebook
+jupyter
+ipykernel

@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PDFs
+*.pdf
+
+# Dataset
+data.json
