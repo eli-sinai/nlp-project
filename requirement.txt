@@ -1,7 +1,9 @@
 numpy
 pandas
+seaborn
 
-# Deep Learning & NLP
+# ML, Deep Learning & NLP
+scikit-learn
 torch
 
 # Notebook
