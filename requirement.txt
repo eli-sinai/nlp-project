@@ -5,6 +5,7 @@ seaborn
 # ML, Deep Learning & NLP
 scikit-learn
 torch
+gensim
 
 # Notebook
 jupyter
